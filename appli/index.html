@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fbf7f0">
+<meta name="color-scheme" content="light dark">
+<title>Suivi coach · Margarita Blanc</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<!-- Police Plus Jakarta Sans ; si hors ligne, la pile système prend le relais (voir style.css) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Applique tout de suite les préférences mémorisées (très grand texte, thème) pour éviter un flash.
+  try {
+    if (localStorage.getItem("pref-texte") === "grand") document.documentElement.classList.add("tres-grand");
+    var th = localStorage.getItem("pref-theme"); if (th) document.documentElement.dataset.theme = th;
+  } catch (e) {}
+</script>
+</head>
+<body>
+<div id="app"></div>
+<noscript>Cette appli a besoin de JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

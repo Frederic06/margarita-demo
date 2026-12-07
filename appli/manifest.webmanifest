@@ -1,0 +1,10 @@
+{
+  "name": "Suivi coach · Margarita Blanc",
+  "short_name": "Suivi coach",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf7f0",
+  "theme_color": "#0d5c4a",
+  "lang": "fr",
+  "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
