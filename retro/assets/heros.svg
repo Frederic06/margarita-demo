@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="soleil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7c544"/>
+      <stop offset=".5" stop-color="#ef9a2a"/>
+      <stop offset="1" stop-color="#d0561b"/>
+    </linearGradient>
+    <mask id="raies">
+      <rect width="400" height="460" fill="#fff"/>
+      <rect x="0" y="222" width="400" height="5" fill="#000"/>
+      <rect x="0" y="243" width="400" height="8" fill="#000"/>
+      <rect x="0" y="267" width="400" height="11" fill="#000"/>
+      <rect x="0" y="294" width="400" height="14" fill="#000"/>
+    </mask>
+  </defs>
+  <rect width="400" height="460" fill="#fbe7bf"/>
+  <circle cx="200" cy="200" r="330" fill="#f9dca6"/>
+  <circle cx="200" cy="200" r="268" fill="#f7cf8c"/>
+  <circle cx="200" cy="200" r="210" fill="#f5c174"/>
+  <circle cx="200" cy="200" r="160" fill="#f3b15c"/>
+  <circle cx="200" cy="200" r="128" fill="url(#soleil)" mask="url(#raies)"/>
+  <path d="M-100 318 q50 -18 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V460 H-100 Z" fill="#f0b030"/>
+  <path d="M-150 348 q50 -18 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V460 H-150 Z" fill="#e07a1f"/>
+  <path d="M-100 378 q50 -18 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V460 H-100 Z" fill="#c8551b"/>
+  <path d="M-150 408 q50 -18 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V460 H-150 Z" fill="#3b2314"/>
+</svg>
