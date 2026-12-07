@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 540" preserveAspectRatio="xMidYMax slice">
+  <!-- Antibes stylisé, façon affiche : ciel, soleil, Alpes enneigées, vieille ville sur ses remparts, mer, voilier. -->
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9d6e8"/>
+      <stop offset=".5" stop-color="#e6edf0"/>
+      <stop offset="1" stop-color="#fbe2b2"/>
+    </linearGradient>
+    <linearGradient id="mer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2067a3"/>
+      <stop offset=".45" stop-color="#0f4577"/>
+      <stop offset="1" stop-color="#0a2f55"/>
+    </linearGradient>
+    <linearGradient id="mur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0ad62"/>
+      <stop offset="1" stop-color="#c88840"/>
+    </linearGradient>
+    <linearGradient id="bastion" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e7b86f"/>
+      <stop offset=".6" stop-color="#d49a4f"/>
+      <stop offset="1" stop-color="#b8793a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="540" fill="url(#ciel)"/>
+
+  <!-- Soleil -->
+  <circle cx="372" cy="128" r="78" fill="#f9dc7e" opacity=".35"/>
+  <circle cx="372" cy="128" r="60" fill="#f8d257" opacity=".6"/>
+  <circle cx="372" cy="128" r="44" fill="#f6c633"/>
+
+  <!-- Alpes au loin -->
+  <path d="M0 282 L40 250 L74 266 L122 214 L164 250 L206 226 L250 258 L300 210 L344 246 L392 218 L436 250 L480 232 L480 310 L0 310 Z" fill="#a9c2d6"/>
+  <path d="M122 214 L108 229 L118 227 L126 235 L136 226 L143 231 Z M300 210 L285 225 L296 223 L303 231 L312 223 L321 228 Z M392 218 L379 230 L389 229 L396 235 L404 229 L410 232 Z M206 226 L196 236 L206 235 L213 240 L219 236 Z" fill="#ffffff"/>
+  <path d="M0 300 L70 282 L140 296 L210 278 L280 294 L350 280 L420 292 L480 282 L480 312 L0 312 Z" fill="#8fb0c8"/>
+
+  <!-- Mer -->
+  <rect y="310" width="480" height="230" fill="url(#mer)"/>
+  <g fill="#f6c633">
+    <rect x="346" y="324" width="52" height="4" rx="2"/>
+    <rect x="330" y="338" width="84" height="4" rx="2" opacity=".85"/>
+    <rect x="352" y="352" width="40" height="4" rx="2" opacity=".7"/>
+    <rect x="338" y="366" width="66" height="4" rx="2" opacity=".5"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".3">
+    <path d="M330 420 q12 -10 24 0 t24 0"/>
+    <path d="M400 452 q12 -10 24 0 t24 0"/>
+    <path d="M290 488 q12 -10 24 0 t24 0 t24 0"/>
+    <path d="M40 486 q12 -10 24 0 t24 0"/>
+    <path d="M150 506 q12 -10 24 0 t24 0"/>
+  </g>
+
+  <!-- Voilier -->
+  <g transform="translate(424 298)">
+    <path d="M0 0 L0 44 L-26 44 Z" fill="#ffffff"/>
+    <path d="M4 7 L4 44 L22 44 Z" fill="#c4532d"/>
+    <path d="M-30 48 L28 48 L21 57 L-23 57 Z" fill="#0a2f55"/>
+  </g>
+
+  <!-- Vieille ville -->
+  <g>
+    <!-- arrière-plan de maisons -->
+    <rect x="0" y="246" width="40" height="90" fill="#efd3a0"/>
+    <path d="M-4 248 L20 232 L44 248 Z" fill="#b5502c"/>
+    <rect x="34" y="232" width="44" height="104" fill="#f3dfb9"/>
+    <path d="M30 234 L56 216 L82 234 Z" fill="#c4532d"/>
+    <rect x="160" y="236" width="44" height="100" fill="#f1d8a8"/>
+    <path d="M156 238 L182 220 L208 238 Z" fill="#b5502c"/>
+    <rect x="200" y="252" width="52" height="84" fill="#e6bd80"/>
+    <path d="M196 254 L226 236 L256 254 Z" fill="#c4532d"/>
+    <rect x="248" y="268" width="38" height="68" fill="#f3dfb9"/>
+    <path d="M244 270 L267 256 L290 270 Z" fill="#b5502c"/>
+    <!-- fenêtres et volets -->
+    <g fill="#0f4577">
+      <rect x="8" y="262" width="8" height="13"/><rect x="24" y="262" width="8" height="13"/>
+      <rect x="8" y="290" width="8" height="13"/><rect x="24" y="290" width="8" height="13"/>
+      <rect x="44" y="248" width="8" height="13"/><rect x="60" y="248" width="8" height="13"/>
+      <rect x="44" y="274" width="8" height="13"/><rect x="60" y="274" width="8" height="13"/>
+      <rect x="44" y="300" width="8" height="13"/><rect x="60" y="300" width="8" height="13"/>
+      <rect x="170" y="252" width="8" height="13"/><rect x="186" y="252" width="8" height="13"/>
+      <rect x="170" y="280" width="8" height="13"/><rect x="186" y="280" width="8" height="13"/>
+      <rect x="210" y="268" width="9" height="14"/><rect x="232" y="268" width="9" height="14"/>
+      <rect x="210" y="296" width="9" height="14"/><rect x="232" y="296" width="9" height="14"/>
+      <rect x="258" y="282" width="7" height="12"/><rect x="271" y="282" width="7" height="12"/>
+    </g>
+    <!-- clocher de la cathédrale -->
+    <rect x="84" y="150" width="30" height="186" fill="#dba659"/>
+    <rect x="84" y="150" width="30" height="7" fill="#c3843d"/>
+    <rect x="84" y="196" width="30" height="5" fill="#c3843d"/>
+    <path d="M90 186 a9 9 0 0 1 18 0 v8 h-18 Z" fill="#6e331b"/>
+    <path d="M93 226 a6 6 0 0 1 12 0 v12 h-12 Z" fill="#6e331b"/>
+    <rect x="88" y="140" width="22" height="10" fill="#c3843d"/>
+    <path d="M90 140 L99 122 L108 140 Z" fill="#b5502c"/>
+    <!-- tour carrée du château Grimaldi -->
+    <rect x="116" y="176" width="40" height="160" fill="#e7bd7c"/>
+    <rect x="146" y="176" width="10" height="160" fill="#d3a060"/>
+    <path d="M114 176 h44 v-12 h-7 v6 h-7 v-6 h-8 v6 h-7 v-6 h-8 v6 h-7 v-6 Z" fill="#e7bd7c"/>
+    <rect x="128" y="196" width="10" height="18" rx="5" fill="#6e331b"/>
+    <rect x="128" y="234" width="10" height="18" rx="5" fill="#6e331b"/>
+  </g>
+
+  <!-- Remparts : mur crénelé + bastion arrondi -->
+  <path d="M0 336 h10 v-12 h14 v12 h12 v-12 h14 v12 h12 v-12 h14 v12 h12 v-12 h14 v12 h12 v-12 h14 v12 h12 v-12 h14 v12 h12 v-12 h14 v12 h12 v-12 h14 v12 h12 v-12 h14 v12 h20 L322 336 L330 420 L0 420 Z" fill="url(#mur)"/>
+  <g stroke="#b47636" stroke-width="2" opacity=".45">
+    <path d="M0 356 H324"/><path d="M0 378 H326"/><path d="M0 400 H328"/>
+  </g>
+  <!-- bastion -->
+  <path d="M190 330 h70 v-10 h-10 v-6 h-50 v6 h-10 Z" fill="#d49a4f"/>
+  <path d="M186 330 H264 L272 420 H178 Z" fill="url(#bastion)"/>
+  <path d="M206 360 h12 v18 h-12 Z M236 360 h12 v18 h-12 Z" fill="#6e331b" opacity=".75"/>
+  <!-- pied des remparts dans l'eau -->
+  <path d="M0 420 H334 L344 430 H0 Z" fill="#8f5f2c"/>
+  <path d="M0 432 H340 L326 456 H0 Z" fill="#d9a35a" opacity=".16"/>
+</svg>

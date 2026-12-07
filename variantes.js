@@ -10,7 +10,16 @@
     ["retro", "4 · La conversation", "On discute avec Margarita"],
     ["energie", "5 · Votre programme", "On compose son programme et son prix"]
   ];
-  var chemin = location.pathname.slice(BASE.length).split("/")[1] || "";
+  /* Designs du premier tour, appliqués au site original : dossiers original-<nom>/ */
+  var DESIGNS = [["", "Vert"], ["magazine", "Magazine"], ["riviera", "Riviera"], ["energie", "Énergie"], ["repere", "Repère"], ["retro", "Rétro"]];
+  var morceaux = location.pathname.slice(BASE.length).split("/");
+  var chemin = morceaux[1] || "";
+  var reste = morceaux.slice(2).join("/");
+  var designActuel = null;
+  if (chemin === "original" || chemin.indexOf("original-") === 0) {
+    designActuel = chemin.slice(9);
+    chemin = "original";
+  }
   var i = 0;
   for (var k = 0; k < V.length; k++) if (V[k][0] === chemin) i = k;
   var url = function (n) { return BASE + "/" + V[n][0] + "/"; };
@@ -34,6 +43,11 @@
     "#mv-liste a[aria-current]{background:#ffd54a;color:#111}" +
     "#mv-liste span{display:block;font-size:14px;opacity:.75}" +
     "#mv-liste .mv-sep{border-top:1px solid #444;margin:6px 4px}" +
+    "#mv-designs{padding:8px 8px 10px;border-bottom:1px solid #444;margin-bottom:6px}" +
+    "#mv-designs>span{display:block;font-size:14px;opacity:.75;margin:0 4px 8px}" +
+    "#mv-designs div{display:flex;flex-wrap:wrap;gap:6px}" +
+    "#mv-liste #mv-designs a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid #555;border-radius:999px}" +
+    "#mv-liste #mv-designs a[aria-current]{background:#ffd54a;color:#111;border-color:#ffd54a;font-weight:700}" +
     "@media print{#mv-barre,#mv-liste{display:none!important}}";
   document.head.appendChild(css);
 
@@ -57,6 +71,27 @@
   document.body.appendChild(barre);
   document.body.appendChild(liste);
   var bouton = barre.querySelector("#mv-nom");
+  if (designActuel !== null) {
+    var designs = document.createElement("div");
+    designs.id = "mv-designs";
+    designs.setAttribute("role", "group");
+    designs.setAttribute("aria-label", "Design de l'original (même page)");
+    var t = "<span>Design de l'original, même page :</span><div>";
+    for (var j = 0; j < DESIGNS.length; j++) {
+      var dossier = DESIGNS[j][0] ? "original-" + DESIGNS[j][0] : "original";
+      t += '<a href="' + BASE + "/" + dossier + "/" + reste + location.hash + '"' +
+        (DESIGNS[j][0] === designActuel ? ' aria-current="true"' : "") + ">" + DESIGNS[j][1] + "</a>";
+    }
+    designs.innerHTML = t + "</div>";
+    liste.insertBefore(designs, liste.firstChild);
+    var nomDesign = "";
+    for (var m = 0; m < DESIGNS.length; m++) if (DESIGNS[m][0] === designActuel) nomDesign = DESIGNS[m][1];
+    bouton.innerHTML = "Original · " + nomDesign + " <small>▾ changer</small>";
+    /* À la première visite de l'original, ouvrir la liste pour montrer qu'on peut changer de design */
+    try {
+      if (!sessionStorage.getItem("mv-vu")) { sessionStorage.setItem("mv-vu", "1"); liste.hidden = false; bouton.setAttribute("aria-expanded", "true"); }
+    } catch (e) {}
+  }
   bouton.addEventListener("click", function () {
     liste.hidden = !liste.hidden;
     bouton.setAttribute("aria-expanded", String(!liste.hidden));
